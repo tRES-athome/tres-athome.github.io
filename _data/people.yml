@@ -11,31 +11,31 @@ roles:
       - name: "Tetsunari Inamura"
         team: erasers
         affiliation: "Tamagawa University"
-        url: ""
+        url: "https://unitama.tamagawa.ac.jp/kgResult/english/researchersHtml/R230120/R230120_Researcher.html"
       - name: "Yoshiaki Mizuchi"
         team: erasers
         affiliation: "Tamagawa University"
-        url: ""
+        url: "https://www.tamagawa.ac.jp/college_of_engineering/teachers/detail/106mizuchi.html"
       - name: "Junji Nishino"
         team: erasers
         affiliation: "Tamagawa University"
-        url: ""
+        url: "https://www.tamagawa.ac.jp/college_of_engineering/teachers/detail/107nishino.html"
       - name: "Sansei Hori"
         team: erasers
         affiliation: "Tamagawa University"
-        url: ""
+        url: "https://www.tamagawa.ac.jp/college_of_engineering/teachers/detail/108hori.html"
       - name: "Yongwoon Choi"
         team: sobits
         affiliation: "Soka University"
-        url: ""
+        url: "https://www.soka.ac.jp/en/faculty-profile/yongwoon-choi/"
       - name: "Yoshinobu Hagiwara"
         team: sobits
         affiliation: "Soka University"
-        url: ""
+        url: "https://www.soka.ac.jp/en/faculty-profile/yoshinobu-hagiwara/"
       - name: "Yuma Yoshimoto"
         team: ready
         affiliation: "National Institute of Technology, Kitakyushu College"
-        url: ""
+        url: "https://researchmap.jp/yoshimoto116"
   - role: "Team Leader"
     name: ""
     affiliation: ""
