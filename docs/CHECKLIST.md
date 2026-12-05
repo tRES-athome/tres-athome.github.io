@@ -11,7 +11,7 @@
 - [ ] **Principal Investigator**：氏名・所属・研究室/個人サイトURL → `people.yml` `roles`
 - [ ] **Team Leader**：氏名・所属 → `people.yml` `roles`
 - [ ] **Contact Person**：氏名・所属 → `people.yml` `roles`
-- [ ] **連絡方法**：tRES 用のメールアドレス（チーム共用推奨、`[at]` 表記）→ `people.yml` `contact`
+- [x] **連絡方法**：tres@aibot.jp（共用メーリングリスト、2026-12-05 掲載）
 - [ ] **メンバー名簿**（3チーム分、表記は英語、学年/役職、担当）→ `people.yml` `rosters`
   - [x] eR@sers：22名（erasers.jp/members の「2027 nuremberg」リスト、2026-11-24 反映）
   - [x] SOBITS：教員2名＋39名（SOBITS名簿の「加入」、2026-11-24 反映）

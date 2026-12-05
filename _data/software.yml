@@ -2,6 +2,7 @@
 # The CfP counts only DOCUMENTED, ACTIVE repositories. Before listing a repository, check:
 #   - it is public, has a README with install + usage instructions, and was updated recently
 #   - `docs` points to the README (or documentation site)
+#   - `readme` (optional) is a separate README link, when `docs` is a wiki or overview page
 #   - `readme_lang` says which languages the README is available in
 # `checked` = date someone last verified the entry (YYYY-MM-DD).
 
@@ -88,19 +89,21 @@
 - name: "SIGVerse"
   team: erasers
   repo: "https://github.com/sigverse"
-  docs: "https://github.com/sigverse"
+  readme: "https://github.com/SIGVerse/sigverse_unity_project/blob/master/README.md"
+  docs: "https://github.com/SIGVerse/sigverse_unity_project/wiki"
   purpose: "Cloud-based VR platform combining physics, perception and communication simulation for human-robot interaction research."
-  stack: "Unity · ROS"
+  stack: "Unity · ROS 2"
   license: "See each repository"
   readme_lang: "To be confirmed"
-  checked: "2026-11-22"
+  checked: "2026-12-05"
 
 - name: "RoboCup@Home Simulation"
   team: erasers
   repo: "https://github.com/robocupathomesim"
+  readme: "https://github.com/RoboCupAtHomeSim/overview/blob/master/README.md"
   docs: "https://github.com/RoboCupAtHomeSim/overview"
   purpose: "Unity projects and ROS packages for RoboCup@Home simulation tasks (Handyman, Interactive Cleanup, Human Navigation)."
   stack: "Unity · ROS / ROS 2"
   license: "See each repository"
   readme_lang: "To be confirmed"
-  checked: "2026-11-22"
+  checked: "2026-12-05"

@@ -36,6 +36,7 @@ description: "Open-source software and repositories of tRES and its partner team
           <dt>Checked</dt><dd><time datetime="{{ s.checked }}">{{ s.checked }}</time></dd>
         </dl>
         <div class="card-links">
+          {% if s.readme %}<a href="{{ s.readme }}">README<span class="visually-hidden"> of {{ s.name }}</span></a>{% endif %}
           <a href="{{ s.docs }}">Documentation<span class="visually-hidden"> for {{ s.name }}</span></a>
           <a href="{{ s.repo }}">Repository<span class="visually-hidden"> of {{ s.name }}</span></a>
         </div>
