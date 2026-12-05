@@ -41,9 +41,8 @@ description: "Research themes of tRES: place and person concept models, VLA fine
     </div>
     <div class="grid grid-2">
       {% for c in site.data.research.community %}
-      {% assign tm = site.data.teams | where: "id", c.team | first %}
       <article class="card">
-        <p class="tags">{% include team-tag.html id=c.team %}</p>
+        <p class="tags">{% if c.teams %}{% for t in c.teams %}{% include team-tag.html id=t %}{% endfor %}{% else %}{% include team-tag.html id=c.team %}{% endif %}</p>
         <h3 style="margin-top:.4em">{{ c.title }}</h3>
         <p>{{ c.text }}</p>
         <div class="card-links"><a href="{{ c.url }}">Learn more<span class="visually-hidden"> about {{ c.title }}</span></a></div>
