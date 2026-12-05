@@ -8,14 +8,14 @@
 - [ ] **【不合格条件 H-G1】チーム集合写真**：メンバーの大半と組み立て済みロボットが一緒に写った、今年度撮影の写真。TDP・動画・Webサイトのいずれかに必須（無いと自動不合格）。Webサイトにも載せるのが安全 → [審査基準](https://athome.robocup.org/rules/submission-review-criteria/)
   - 2026-11-22：暫定で2枚掲載（eR@sers & Re@dy の RoboCup 2026 Incheon 写真〔erasers.jp の元画像 6000×4000 から 1600px に縮小〕、SOBITS 集合写真〔撮影年未記載〕）→ `_data/team_photos.yml`。最新の集合写真（できれば3チーム合同）と高解像度版に差し替え予定
 
-- [ ] **Principal Investigator**：氏名・所属・研究室/個人サイトURL → `people.yml` `roles`
+- [ ] **Principal Investigator**：7名掲載済み（2026-12-05）。各PIの Web サイトURL が未設定（CfPで必須）
 - [ ] **Team Leader**：氏名・所属 → `people.yml` `roles`
 - [ ] **Contact Person**：氏名・所属 → `people.yml` `roles`
 - [x] **連絡方法**：tres@aibot.jp（共用メーリングリスト、2026-12-05 掲載）
 - [ ] **メンバー名簿**（3チーム分、表記は英語、学年/役職、担当）→ `people.yml` `rosters`
   - [x] eR@sers：22名（erasers.jp/members の「2027 nuremberg」リスト、2026-11-24 反映）
   - [x] SOBITS：教員2名＋39名（SOBITS名簿の「加入」、2026-11-24 反映）
-  - [ ] Re@dy
+  - [x] Re@dy：2名（Yuma Yoshimoto, Rion Yofu、2026-12-05 反映。メンバーページなし）
   - [ ] 他チームとの重複メンバーの扱い（会議方針：外部チームの正式メンバーは tRES の名簿に入れない）
   - [ ] 掲載の同意（氏名・写真）
 - [x] **ロボットの写真**（G1、HSR 各1枚。eR@sers サイトの写真を使用、2026-11-22 追加）→ `robots.yml` `media`

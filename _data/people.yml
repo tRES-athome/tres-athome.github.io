@@ -5,16 +5,38 @@
 
 roles:
   - role: "Principal Investigator"
-    name: ""
-    affiliation: ""
-    url: ""            # link to the PI's research group / personal website (required)
-    confirmed: false
+    confirmed: true
+    # One entry per PI. `url` = research group or personal website (required by the CfP).
+    people:
+      - name: "Tetsunari Inamura"
+        team: erasers
+        affiliation: "Tamagawa University"
+        url: ""
+      - name: "Yoshiaki Mizuchi"
+        team: erasers
+        affiliation: "Tamagawa University"
+        url: ""
+      - name: "Junji Nishino"
+        team: erasers
+        affiliation: "Tamagawa University"
+        url: ""
+      - name: "Sansei Hori"
+        team: erasers
+        affiliation: "Tamagawa University"
+        url: ""
+      - name: "Yongwoon Choi"
+        team: sobits
+        affiliation: "Soka University"
+        url: ""
+      - name: "Yoshinobu Hagiwara"
+        team: sobits
+        affiliation: "Soka University"
+        url: ""
+      - name: "Yuma Yoshimoto"
+        team: ready
+        affiliation: "National Institute of Technology, Kitakyushu College"
+        url: ""
   - role: "Team Leader"
-    name: ""
-    affiliation: ""
-    url: ""
-    confirmed: false
-  - role: "Contact Person"
     name: ""
     affiliation: ""
     url: ""
@@ -30,7 +52,9 @@ contact:
 # Example: - { name: "Taro Yamada", position: "M1 student", role: "Navigation" }
 rosters:
   - team: ready
-    members: []
+    members:
+      - name: "Yuma Yoshimoto"
+      - name: "Rion Yofu"
     members_page: ""
   - team: erasers
     # Source: https://erasers.jp/members/ ("2027 nuremberg" list, checked 2026-11-24)

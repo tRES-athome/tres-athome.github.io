@@ -15,7 +15,7 @@
 | W5 | Team members | People（`/people/`）チーム別ロスター | `people.yml` `rosters` | ❌ 名簿未確定 |
 | W5a | Principal Investigator … with a link to their website | People「Key roles」 | `people.yml` `roles` | ❌ 未確定 |
 | W5b | Team Leader | People「Key roles」 | 同上 | ❌ 未確定 |
-| W5c | Contact Person | People「Key roles」「Contact」、フッター | `people.yml` `roles`, `contact` | ❌ 未確定 |
+| W5c | Contact Person | People「Contact」、フッター（tres@aibot.jp） | `people.yml` `contact` | ⚠️ 共用アドレスのみ掲載。チームの判断で Contact Person の氏名は掲載しない（2026-12-05） |
 | W6 | Previous participation in RoboCup, local RoboCup tournaments, and rankings | History & Awards（`/history/`）、About「Track record」 | `awards.yml` | ✅ 各チーム別に明記。tRES は「実績なし」と明示 |
 | W7 | *Only documented active software repositories are considered … clear and straightforward to other teams how to use your software* | Software ページ冒頭「How to use our software」、各カードの Documentation リンク・確認日 | `software.yml` `docs`, `checked` | ⚠️ 英語READMEのないリポジトリあり（g1_ws 等） |
 
