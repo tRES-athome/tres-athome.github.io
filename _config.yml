@@ -11,8 +11,6 @@ url: "https://tres-athome.github.io"
 baseurl: ""
 lang: en
 
-# Date shown in the footer as "Last updated". Update when content changes.
-last_updated: "2026-11-22"
 
 # Publications from this year onward are listed (CfP: "last 5 years").
 publications_since: 2022

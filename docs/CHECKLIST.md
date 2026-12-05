@@ -61,4 +61,3 @@
 - [ ] `main` ブランチへマージ
 - [ ] Settings → Pages で公開設定、HTTPS 有効化
 - [ ] スマホ・PC で表示確認、リンク切れ確認
-- [ ] `_config.yml` の `last_updated` を更新

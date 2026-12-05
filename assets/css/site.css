@@ -316,8 +316,6 @@ tr:last-child td { border-bottom: 0; }
 @media (min-width: 720px) { .footer-grid { grid-template-columns: 2fr 1fr 1fr; } }
 .footer-head { font-size: .85rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-bottom: .6em; }
 .footer-text { font-size: .95rem; color: var(--ink-soft); margin: .5em 0; }
-.footer-meta { border-top: 1px solid var(--line); margin-top: 24px; padding-top: 12px; color: var(--muted); }
-.footer-meta p { margin: 0; }
 
 @media print {
   .site-header, .nav-toggle, .filters, .skip-link { display: none !important; }

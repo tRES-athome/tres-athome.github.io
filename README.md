@@ -62,7 +62,6 @@ bundle exec jekyll serve
 | ロボットの写真・動画 | 画像を `assets/img/robots/` に置き、`_data/robots.yml` の `media` に追加（`alt` 必須） |
 | TDP・動画を公開 | `_data/qualification.yml` の `current` で `url`（と `youtube_id`）を入れ、`status` を変更 |
 | OSS を追加 | `_data/software.yml`（README・利用方法があり、更新が続いているもののみ） |
-| 最終更新日 | `_config.yml` の `last_updated` |
 | 掲載する論文の年 | `_config.yml` の `publications_since`（2027年度に更新するなら 2023 など） |
 
 YAML の注意: インデントはスペース2つ。`:` や `"` を含む文字列は `"..."` で囲み、中の `"` は `\"` にします。
