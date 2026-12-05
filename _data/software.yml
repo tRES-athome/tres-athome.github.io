@@ -4,7 +4,6 @@
 #   - `docs` points to the README (or documentation site)
 #   - `readme` (optional) is a separate README link, when `docs` is a wiki or overview page
 #   - `readme_lang` says which languages the README is available in
-# `checked` = date someone last verified the entry (YYYY-MM-DD).
 
 - name: "SOBITS Gazebo Worlds"
   team: sobits
@@ -14,7 +13,6 @@
   stack: "ROS 2 Jazzy · Gazebo · Ubuntu 24.04"
   license: "BSD-3-Clause"
   readme_lang: "English, Japanese"
-  checked: "2026-11-22"
 
 - name: "SOBIT LIGHT"
   team: sobits
@@ -23,8 +21,7 @@
   purpose: "Open-source mobile manipulator based on the Kachaka base, with hardware and ROS software."
   stack: "ROS 2"
   license: "BSD-3-Clause"
-  readme_lang: "To be confirmed"
-  checked: "2026-11-22"
+  readme_lang: "English, Japanese"
 
 - name: "SOBIT HOME"
   team: sobits
@@ -33,8 +30,7 @@
   purpose: "Dual-arm mobile manipulator with a swerve-drive base and a height-adjustable torso; hardware model and ROS software."
   stack: "ROS 2"
   license: "BSD-3-Clause"
-  readme_lang: "To be confirmed"
-  checked: "2026-11-22"
+  readme_lang: "English, Japanese"
 
 - name: "SOBITS VLA Tools"
   team: sobits
@@ -44,7 +40,6 @@
   stack: "ROS 2 Humble · Python ≥ 3.10 · Ubuntu 22.04"
   license: "BSD-3-Clause"
   readme_lang: "Japanese, English"
-  checked: "2026-11-22"
 
 - name: "SOBITS Viz"
   team: sobits
@@ -53,8 +48,7 @@
   purpose: "Shared visualization (Rerun, Foxglove, RViz2) for SOBITS robots from one robot description."
   stack: "ROS 2"
   license: "BSD-3-Clause"
-  readme_lang: "To be confirmed"
-  checked: "2026-11-22"
+  readme_lang: "English, Japanese"
 
 - name: "erasers_kachaka"
   team: erasers
@@ -64,7 +58,6 @@
   stack: "ROS 2"
   license: "To be confirmed"
   readme_lang: "To be confirmed"
-  checked: "2026-11-22"
 
 - name: "g1_ws"
   team: erasers
@@ -73,8 +66,7 @@
   purpose: "Development workspace for the Unitree G1 humanoid (speech, localization and perception integration)."
   stack: "ROS 2 Humble · Docker"
   license: "To be confirmed"
-  readme_lang: "Japanese"
-  checked: "2026-11-22"
+  readme_lang: "English, Japanese"
 
 - name: "Unitree G1 Amazing Hand Connector"
   team: erasers
@@ -83,8 +75,7 @@
   purpose: "Connector for mounting the open-hardware Amazing Hand on the Unitree G1."
   stack: "Hardware"
   license: "To be confirmed"
-  readme_lang: "To be confirmed"
-  checked: "2026-11-22"
+  readme_lang: "English, Japanese"
 
 - name: "SIGVerse"
   team: erasers
@@ -94,8 +85,7 @@
   purpose: "Cloud-based VR platform combining physics, perception and communication simulation for human-robot interaction research."
   stack: "Unity · ROS 2"
   license: "See each repository"
-  readme_lang: "To be confirmed"
-  checked: "2026-12-05"
+  readme_lang: "English"
 
 - name: "RoboCup@Home Simulation"
   team: erasers
@@ -105,5 +95,4 @@
   purpose: "Unity projects and ROS packages for RoboCup@Home simulation tasks (Handyman, Interactive Cleanup, Human Navigation)."
   stack: "Unity · ROS / ROS 2"
   license: "See each repository"
-  readme_lang: "To be confirmed"
-  checked: "2026-12-05"
+  readme_lang: "English"
