@@ -7,8 +7,8 @@ lead: "Publications by the partner teams from the last five years. Each entry sh
 description: "Publications of the tRES partner teams (Re@dy, eR@sers, SOBITS) from the last five years."
 ---
 {% assign since = site.publications_since %}
-{% assign pubs = site.data.publications | where_exp: "p", "p.year >= since" | sort: "year" | reverse %}
-{% assign years = pubs | map: "year" | uniq %}
+{% assign pubs = site.data.publications | where_exp: "p", "p.year >= since" %}
+{% assign years = pubs | map: "year" | uniq | sort | reverse %}
 <section class="section">
   <div class="container">
     <div class="filters" data-filter-target="#pub-list" data-filter-key="team" role="group" aria-label="Filter publications by team">
@@ -26,12 +26,11 @@ description: "Publications of the tRES partner teams (Re@dy, eR@sers, SOBITS) fr
           {% for p in pubs %}{% if p.year == y %}
           <li class="entry" data-team="{{ p.team }}">
             <p class="entry-title">{% if p.url != "" %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</p>
-            <p class="entry-sub">{{ p.authors }}<br><em>{{ p.venue }}</em>, {{ p.year }}.</p>
+            {% capture yr %}{{ p.year }}{% endcapture %}<p class="entry-sub">{{ p.authors }}<br><em>{{ p.venue }}</em>{% unless p.venue contains yr %}, {{ p.year }}{% endunless %}.</p>
             <p class="tags">
               {% include team-tag.html id=p.team %}
-              <span class="badge">{% case p.type %}{% when "journal" %}Journal{% when "conference" %}Conference{% when "workshop" %}Workshop{% when "tdp" %}Team Description Paper{% when "talk" %}Talk / Presentation{% else %}{{ p.type }}{% endcase %}</span>
-              {% if p.pdf %}<a class="badge badge-ok" href="{{ p.url }}">PDF<span class="visually-hidden"> of {{ p.title }}</span></a>{% endif %}
-              {% if p.url == "" %}<span class="badge">Link to be added</span>{% endif %}
+              <span class="badge">{% case p.type %}{% when "journal" %}Journal{% when "conference" %}Conference{% when "workshop" %}Workshop{% when "book" %}Book{% when "tdp" %}Team Description Paper{% when "talk" %}Talk / Presentation{% else %}{{ p.type }}{% endcase %}</span>
+              {% if p.pdf %}{% assign ext = p.url | split: "." | last %}<a class="badge badge-ok" href="{{ p.url }}">{% if ext == "pdf" %}PDF{% else %}Open access{% endif %}<span class="visually-hidden">: {{ p.title }}</span></a>{% endif %}
               {% if p.note %}<span class="small muted">{{ p.note }}</span>{% endif %}
             </p>
           </li>
@@ -45,8 +44,7 @@ description: "Publications of the tRES partner teams (Re@dy, eR@sers, SOBITS) fr
       <strong>Earlier publications</strong>
       <p>Publications before {{ since }} are listed on the partner teams’ websites:
         <a href="https://teamsobits.github.io/publication.html">SOBITS publications</a> ·
-        <a href="https://erasers.jp/publication/">eR@sers publications</a>.
-        Re@dy publications: <span class="badge badge-tbc">To be confirmed</span></p>
+        <a href="https://erasers.jp/publication/">eR@sers publications</a>.</p>
     </div>
   </div>
 </section>
