@@ -1,5 +1,5 @@
 # Robots planned for RoboCup@Home 2027.
-# status: shown as a badge ("Planned platform" until the configuration is final).
+# status: shown as a badge next to the robot name.
 # media: add photos/videos once the team holds the rights to publish them.
 #   - type: image   src: /assets/img/robots/g1.jpg   alt: "..."   credit: "Photo: ..."
 #   - type: youtube id: "VIDEO_ID"   title: "..."
@@ -9,7 +9,7 @@
   name: "Unitree G1"
   maker: "Unitree Robotics"
   kind: "Full-size humanoid robot"
-  status: "Planned platform"
+  status: "RoboCup@Home 2027"
   operated_by: "eR@sers"
   summary: >-
     A full-size humanoid robot. eR@sers is working on enabling the G1 to perform tasks in
@@ -37,7 +37,7 @@
   name: "Toyota HSR (Type B)"
   maker: "Toyota Motor Corporation"
   kind: "Mobile manipulator for domestic service"
-  status: "Planned platform"
+  status: "RoboCup@Home 2027"
   operated_by: "To be confirmed"
   summary: >-
     The Human Support Robot (HSR) is a mobile manipulator with a single arm, developed by

@@ -3,16 +3,11 @@ layout: default
 title: Robots
 permalink: /robots/
 kicker: Robots
-lead: "tRES plans to compete with two robots: the Unitree G1 humanoid and the Toyota HSR (Type B). The configuration for 2027 is not final yet."
+lead: "tRES uses two robots: the Unitree G1 humanoid and the Toyota HSR (Type B)."
 description: "The robots of tRES: Unitree G1 humanoid and Toyota HSR (Type B)."
 ---
 <section class="section">
   <div class="container">
-    <div class="callout callout-note">
-      <strong>Work in progress</strong>
-      <p>Videos of our robots will be added here. Hardware details marked “to be confirmed” will be updated when the 2027 configuration is fixed.</p>
-    </div>
-
     {% for r in site.data.robots %}
     <article class="robot" id="{{ r.id }}" aria-labelledby="{{ r.id }}-title" {% unless forloop.last %}style="margin-bottom:56px"{% endunless %}>
       <div>
