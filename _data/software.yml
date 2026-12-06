@@ -5,12 +5,12 @@
 #   - `readme` (optional) is a separate README link, when `docs` is a wiki or overview page
 #   - `readme_lang` says which languages the README is available in
 
-- name: "SOBITS Gazebo Worlds"
+- name: "SOBITS Sim Worlds"
   team: sobits
-  repo: "https://github.com/TeamSOBITS/sobits_gazebo_worlds"
-  docs: "https://github.com/TeamSOBITS/sobits_gazebo_worlds#readme"
-  purpose: "Gazebo home-arena worlds with customizable furniture, random YCB object placement, simulated people and GPSR command support."
-  stack: "ROS 2 Jazzy · Gazebo · Ubuntu 24.04"
+  repo: "https://github.com/TeamSOBITS/sobits_sim_worlds"
+  docs: "https://github.com/TeamSOBITS/sobits_sim_worlds#readme"
+  purpose: "RoboCup@Home arenas and furniture models written once and used in Gazebo, Isaac Sim and MuJoCo, with random YCB object placement, simulated people and GPSR command support. Formerly sobits_gazebo_worlds."
+  stack: "ROS 2 Jazzy · Gazebo Harmonic · Isaac Sim · MuJoCo"
   license: "BSD-3-Clause"
   readme_lang: "English, Japanese"
 

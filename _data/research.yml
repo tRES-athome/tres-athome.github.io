@@ -41,13 +41,14 @@ themes:
       Rebuilding a real competition arena inside a simulator, so teams can practise and test
       their robots virtually before touching the real one.
     approach: >-
-      Gazebo worlds with customizable furniture, random placement of everyday objects (YCB),
-      simulated people and support for GPSR-style commands. The SOBITS World Model project aims to
-      connect the real world and simulation (Real2Sim2Real). Conversion to other simulators
-      (e.g. Isaac Sim, MuJoCo) is under consideration.
+      Arena worlds with customizable furniture, random placement of everyday objects (YCB),
+      simulated people and support for GPSR-style commands. Each world is written once and
+      exported to Gazebo (SDF), Isaac Sim (USD) and MuJoCo (MJCF), so the same task can be tested
+      in all three. The SOBITS World Model project aims to connect the real world and simulation
+      (Real2Sim2Real).
     evidence:
-      - label: "SOBITS Gazebo Worlds (open source)"
-        url: "https://github.com/TeamSOBITS/sobits_gazebo_worlds"
+      - label: "SOBITS Sim Worlds (open source)"
+        url: "https://github.com/TeamSOBITS/sobits_sim_worlds"
       - label: "SOBITS research areas (SOBITS World Model)"
         url: "https://teamsobits.github.io/about.html"
 

@@ -44,7 +44,7 @@
 
 | リポジトリ | 確認した内容 |
 |---|---|
-| https://github.com/TeamSOBITS/sobits_gazebo_worlds | README（英/日）、ROS 2 Jazzy・Gazebo、機能一覧、BSD-3-Clause、2026-11 更新 |
+| https://github.com/TeamSOBITS/sobits_sim_worlds（旧 sobits_gazebo_worlds、2026-12 に改名） | README（英/日）、ROS 2 Jazzy・Gazebo、機能一覧、BSD-3-Clause、2026-11 更新 |
 | https://github.com/TeamSOBITS/sobits_vla_tools | README（日/英）、ROS 2 Humble、現在はデータ収集のみ、BSD-3-Clause |
 | https://github.com/TeamSOBITS/sobit_light | README あり、BSD-3-Clause |
 | https://github.com/TeamSOBITS/sobit_home | README あり、BSD-3-Clause |
