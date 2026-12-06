@@ -4,7 +4,7 @@ title: People
 permalink: /people/
 kicker: People
 lead: "The members of tRES come from the three partner teams: Re@dy, eR@sers and SOBITS."
-description: "Members of tRES, Principal Investigators, Team Leader and contact address."
+description: "Members of tRES, Principal Investigators, Team Leader and Contact Person."
 ---
 {% assign P = site.data.people %}
 <section class="section">
@@ -12,7 +12,7 @@ description: "Members of tRES, Principal Investigators, Team Leader and contact 
     <h2>Key roles</h2>
     <div class="table-wrap">
       <table>
-        <caption class="visually-hidden">Principal Investigators and Team Leader of tRES</caption>
+        <caption class="visually-hidden">Principal Investigators, Team Leader and Contact Person of tRES</caption>
         <thead><tr><th scope="col">Role</th><th scope="col">Name</th><th scope="col">Affiliation</th><th scope="col">Website</th></tr></thead>
         <tbody>
           {% for r in P.roles %}
@@ -22,7 +22,7 @@ description: "Members of tRES, Principal Investigators, Team Leader and contact 
             {% if forloop.first %}<th scope="row" rowspan="{{ r.people.size }}" style="text-transform:none;letter-spacing:0;font-size:1rem;color:var(--ink);background:none">{{ r.role }}</th>{% endif %}
             <td>{{ p.name }}</td>
             <td>{{ p.affiliation }} {% include team-tag.html id=p.team %}</td>
-            <td>{% if p.url != "" %}<a href="{{ p.url }}">Website<span class="visually-hidden"> of {{ p.name }}</span></a>{% else %}{% include tbc.html %}{% endif %}</td>
+            <td>{% if p.url != "" %}<a href="{{ p.url }}">Website<span class="visually-hidden"> of {{ p.name }}</span></a>{% elsif r.role == "Contact Person" %}<span class="muted">—</span>{% else %}{% include tbc.html %}{% endif %}</td>
           </tr>
           {% endfor %}
           {% else %}

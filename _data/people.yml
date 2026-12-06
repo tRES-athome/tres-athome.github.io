@@ -37,10 +37,19 @@ roles:
         affiliation: "National Institute of Technology, Kitakyushu College"
         url: "https://researchmap.jp/yoshimoto116"
   - role: "Team Leader"
-    name: ""
-    affiliation: ""
-    url: ""
-    confirmed: false
+    confirmed: true
+    people:
+      - name: "Tetsunari Inamura"
+        team: erasers
+        affiliation: "Tamagawa University"
+        url: "https://unitama.tamagawa.ac.jp/kgResult/english/researchersHtml/R230120/R230120_Researcher.html"
+  - role: "Contact Person"
+    confirmed: true
+    people:
+      - name: "Jiahao Sim"
+        team: sobits
+        affiliation: "Soka University"
+        url: ""
 
 # How to contact tRES (shown on the People page and in the footer).
 # Use a team address or contact form; avoid raw addresses (spam) — write e.g. "contact [at] example.org".

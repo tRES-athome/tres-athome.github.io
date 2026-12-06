@@ -13,9 +13,9 @@
 | W3 | Relevant publications (last 5 years, preferably available to download) | Publications（`/publications/`）年別・チーム別、PDFバッジ | `publications.yml`, `publications_since: 2022` | ⚠️ 18件掲載。リンク未設定の論文あり、Re@dy分なし |
 | W4 | Link to repositories with software for the community | Software（`/software/`）README・リポジトリへのリンク、使い方 | `software.yml` | ✅ 10件（ライセンス・README言語の一部は要確認） |
 | W5 | Team members | People（`/people/`）チーム別ロスター | `people.yml` `rosters` | ❌ 名簿未確定 |
-| W5a | Principal Investigator … with a link to their website | People「Key roles」 | `people.yml` `roles` | ❌ 未確定 |
-| W5b | Team Leader | People「Key roles」 | 同上 | ❌ 未確定 |
-| W5c | Contact Person | People「Contact」、フッター（tres@aibot.jp） | `people.yml` `contact` | ⚠️ 共用アドレスのみ掲載。チームの判断で Contact Person の氏名は掲載しない（2026-12-05） |
+| W5a | Principal Investigator … with a link to their website | People「Key roles」 | `people.yml` `roles` | ✅ 7名、所属機関ページへのリンク付き |
+| W5b | Team Leader | People「Key roles」 | `people.yml` `roles` | ✅ Tetsunari Inamura |
+| W5c | Contact Person | People「Key roles」、Contact、フッター | `people.yml` `roles`, `contact` | ✅ Jiahao Sim（連絡先 tres@aibot.jp） |
 | W6 | Previous participation in RoboCup, local RoboCup tournaments, and rankings | History & Awards（`/history/`）、About「Track record」 | `awards.yml` | ✅ 各チーム別に明記。tRES は「実績なし」と明示 |
 | W7 | *Only documented active software repositories are considered … clear and straightforward to other teams how to use your software* | Software ページ冒頭「How to use our software」、各カードの Documentation リンク・確認日 | `software.yml` `docs`, `checked` | ⚠️ 英語READMEのないリポジトリあり（g1_ws 等） |
 
