@@ -11,11 +11,11 @@ roles:
       - name: "Tetsunari Inamura"
         team: erasers
         affiliation: "Tamagawa University"
-        url: "https://unitama.tamagawa.ac.jp/kgResult/english/researchersHtml/R230120/R230120_Researcher.html"
+        url: "https://researchmap.jp/inamura/?lang=english"
       - name: "Yoshiaki Mizuchi"
         team: erasers
         affiliation: "Tamagawa University"
-        url: "https://www.tamagawa.ac.jp/college_of_engineering/teachers/detail/106mizuchi.html"
+        url: "https://researchmap.jp/ymizuchi?lang=en"
       - name: "Junji Nishino"
         team: erasers
         affiliation: "Tamagawa University"
@@ -42,14 +42,14 @@ roles:
       - name: "Tetsunari Inamura"
         team: erasers
         affiliation: "Tamagawa University"
-        url: "https://unitama.tamagawa.ac.jp/kgResult/english/researchersHtml/R230120/R230120_Researcher.html"
+        url: "https://researchmap.jp/inamura/?lang=english"
   - role: "Contact Person"
     confirmed: true
     people:
       - name: "Jiahao Sim"
         team: sobits
         affiliation: "Soka University"
-        url: ""
+        url: "https://simjiahao.github.io"
 
 # How to contact tRES (shown on the People page and in the footer).
 # Use a team address or contact form; avoid raw addresses (spam) — write e.g. "contact [at] example.org".
