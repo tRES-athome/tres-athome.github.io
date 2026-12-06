@@ -68,6 +68,15 @@
   license: "To be confirmed"
   readme_lang: "English, Japanese"
 
+- name: "lidar_stick_ws"
+  team: erasers
+  repo: "https://github.com/trcp/lidar_stick_ws"
+  docs: "https://github.com/trcp/lidar_stick_ws"
+  purpose: "Robot-free 3D mapping: a person pushes a Livox Mid-360 LiDAR on a height-adjustable pole through the arena, GLIM builds a 3D map, and pointcloud_to_2dmap turns it into 2D maps for robots of different heights (used for the Unitree G1 and the Toyota HSR)."
+  stack: "ROS 2 Humble · Docker · GLIM · Livox Mid-360"
+  license: "MIT"
+  readme_lang: ""
+
 - name: "Unitree G1 Amazing Hand Connector"
   team: erasers
   repo: "https://github.com/trcp/g1_amazing_hand_connector"

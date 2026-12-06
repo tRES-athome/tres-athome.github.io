@@ -32,7 +32,7 @@ description: "Open-source software and repositories of tRES and its partner team
         <p>{{ s.purpose }}</p>
         <dl class="facts small">
           <dt>Stack</dt><dd>{{ s.stack }}</dd>
-          <dt>README</dt><dd>{{ s.readme_lang }}</dd>
+          {% if s.readme_lang != "" %}<dt>README</dt><dd>{{ s.readme_lang }}</dd>{% endif %}
         </dl>
         <div class="card-links">
           {% if s.readme %}<a href="{{ s.readme }}">README<span class="visually-hidden"> of {{ s.name }}</span></a>{% endif %}
