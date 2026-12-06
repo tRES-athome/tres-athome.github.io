@@ -13,6 +13,64 @@
 # ---------------------------------------------------------------- tRES
 # (no entries yet: RoboCup@Home 2027 is the first time tRES takes part)
 
+# ---------------------------------------------------------------- Re@dy
+# Source: Re@dy tab of the shared sheet "tRES 業績リスト" (rows below the papers).
+- date: "2026-09"
+  event: "5th Intelligent Home Robotics Challenge (iHR15, Soka University)"
+  scope: other
+  teams: [ready]
+  entrant: "Re@dy"
+  results:
+    - "1st place"
+  source: "https://www.i-homerobotics.org/activity/iHR15"
+
+- date: "2026-04"
+  event: "RoboCup Japan Open 2026 (Shiga)"
+  scope: regional
+  teams: [ready]
+  entrant: "Re@dy"
+  results:
+    - "Participation, @Home Domestic Standard Platform League (Advanced Category)"
+  source: "https://github.com/RoboCupAtHomeJP/AtHome2026/blob/main/rules/DSPL/README.md"
+
+- date: "2025-12"
+  event: "4th Intelligent Home Robotics Challenge (iHR13, The University of Tokyo)"
+  scope: other
+  teams: [ready]
+  entrant: "Re@dy"
+  results:
+    - "1st place"
+  source: "https://www.i-homerobotics.org/activity/iHR13"
+
+- date: "2025-05"
+  event: "RoboCup Japan Open 2025 (Shiga)"
+  scope: regional
+  teams: [ready]
+  entrant: "Re@dy"
+  results:
+    - "5th place, @Home Domestic Standard Platform League (Advanced Category)"
+    - "4th place, @Home DSPL Open Challenge"
+  source: "https://github.com/RoboCupAtHomeJP/AtHome2025/blob/main/rules/DSPL/README.md"
+
+- date: "2025-05"
+  event: "RoboCup Japan Open 2025 (Shiga)"
+  scope: regional
+  teams: [ready]
+  entrant: "Hibikino-Musashi@Home & Re@dy Tamkachallenger (joint team of Kyushu Institute of Technology, NIT Kitakyushu College and The University of Kitakyushu)"
+  results:
+    - "1st place, @Home Open Platform League Open Challenge"
+  source: "https://sites.google.com/site/robocuphomejapan/japanopen2025/results"
+
+- date: "2024-04"
+  event: "RoboCup Japan Open 2024 (Shiga)"
+  scope: regional
+  teams: [ready]
+  entrant: "Re@dy"
+  results:
+    - "Encouragement Award, @Home Domestic Standard Platform League"
+    - "Rookie Award, @Home Domestic Standard Platform League"
+  source: "https://sites.google.com/site/robocuphomejapan/japanopen2024/rcj24-results"
+
 # ---------------------------------------------------------------- eR@sers (and joint entries)
 - date: "2026-07"
   event: "RoboCup 2026 Incheon"
