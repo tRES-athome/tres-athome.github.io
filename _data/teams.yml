@@ -9,7 +9,7 @@
   color: ready
   affiliation: "National Institute of Technology, Kitakyushu College (Fukuoka, Japan)"
   url: ""          # Re@dy has no website
-  github: ""
+  github: ""      # Re@dy has no GitHub organization
   since: "To be confirmed"
   summary: >-
     Re@dy develops home service robots at NIT Kitakyushu College. It won the Intelligent Home
