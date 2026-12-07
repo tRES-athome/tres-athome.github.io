@@ -83,11 +83,11 @@ community:
     title: "RoboCup@Home simulation competition software"
     text: "Unity projects and ROS packages for simulation tasks such as Handyman, Interactive Cleanup and Human Navigation."
     url: "https://github.com/robocupathomesim"
-  - teams: [erasers, sobits]
+  - teams: [ready, erasers, sobits]
     title: "League organization"
     text: >-
-      Members of eR@sers and SOBITS have served on the RoboCup@Home Executive, Technical and
-      Organizing Committees.
+      Members of Re@dy, eR@sers and SOBITS have served on the RoboCup@Home Executive, Technical
+      and Organizing Committees.
     url: "https://erasers.jp/contributions/"
   - team: erasers
     title: "Competition chairs"

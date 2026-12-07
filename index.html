@@ -55,7 +55,7 @@ description: "tRES is a joint RoboCup@Home team formed by Re@dy, eR@sers and SOB
         <ul>{% for f in t.focus %}<li>{{ f }}</li>{% endfor %}</ul>
         {% endif %}
         <div class="card-links">
-          {% if t.url != "" %}<a href="{{ t.url }}">{{ t.name }} website<span class="visually-hidden"> (external)</span></a>{% else %}<span>Website: {% include tbc.html %}</span>{% endif %}
+          {% if t.url != "" %}<a href="{{ t.url }}">{{ t.name }} website<span class="visually-hidden"> (external)</span></a>{% endif %}
           {% if t.github != "" %}<a href="{{ t.github }}">GitHub</a>{% endif %}
         </div>
       </article>
