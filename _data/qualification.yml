@@ -6,16 +6,16 @@ current:
   - id: tdp
     title: "Team Description Paper (TDP) 2027"
     description: "8-page scientific paper (Springer LNAI format) plus a 2-page annex describing tRES's research and robots."
-    status: "In preparation"
+    status: "Submitted"
     url: ""
     pdf: true
 
   - id: video
     title: "Qualification Video 2027"
-    description: "Up to 10 minutes, in English or with English captions, showing the robots solving a task with at least five integrated abilities."
-    status: "In preparation"
-    url: ""          # e.g. https://www.youtube.com/watch?v=XXXXXXXX
-    youtube_id: ""   # optional: set to embed the video on the page
+    description: "Our qualification video for RoboCup@Home 2027, showing the Unitree G1 and the Toyota HSR."
+    status: "Published"
+    url: "https://youtu.be/OkaK6FsDatk"
+    youtube_id: "OkaK6FsDatk"   # embeds the video on the page
 
 # Past qualification materials of the partner teams (links only).
 past:

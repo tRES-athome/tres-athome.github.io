@@ -3,7 +3,7 @@ layout: default
 title: Qualification Materials
 permalink: /qualification/
 kicker: RoboCup@Home 2027
-lead: "Our Team Description Paper and qualification video for RoboCup@Home 2027 will be published here."
+lead: "Our Team Description Paper and qualification video for RoboCup@Home 2027."
 description: "tRES qualification materials for RoboCup@Home 2027: Team Description Paper and qualification video."
 ---
 {% assign Q = site.data.qualification %}
@@ -19,9 +19,9 @@ description: "tRES qualification materials for RoboCup@Home 2027: Team Descripti
           <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/{{ q.youtube_id }}" title="{{ q.title | escape }}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
         {% elsif q.url == "" %}
           {% capture ql %}{{ q.title }}{% endcapture %}
-          {% include media-placeholder.html label=ql caption="Coming soon — this item is in preparation." %}
+          {% if q.status == "Submitted" %}<p class="muted">Submitted for the RoboCup@Home 2027 qualification.</p>{% else %}{% include media-placeholder.html label=ql caption="Coming soon — this item is in preparation." %}{% endif %}
         {% endif %}
-        {% if q.url != "" %}<div class="card-links"><a href="{{ q.url }}">{% if q.pdf %}Download {{ q.title }} (PDF){% else %}Watch {{ q.title }}{% endif %}</a></div>{% endif %}
+        {% if q.url != "" %}<div class="card-links"><a href="{{ q.url }}">{% if q.pdf %}Download {{ q.title }} (PDF){% else %}Watch on YouTube{% endif %}</a></div>{% endif %}
       </article>
       {% endfor %}
     </div>
