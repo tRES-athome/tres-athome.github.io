@@ -12,10 +12,14 @@
   github: ""
   since: "To be confirmed"
   summary: >-
-    Re@dy competed together with eR@sers at RoboCup 2026 Incheon, where the joint entry
-    "eR@sers & Re@dy" received the Best Humanoid Award. A full team profile will be added
-    after confirmation.
-  focus: []
+    Re@dy develops home service robots at NIT Kitakyushu College. It won the Intelligent Home
+    Robotics Challenge in 2025 and 2026, took 1st place in the @Home OPL Open Challenge at
+    RoboCup Japan Open 2025 as part of a joint team, and received the Best Humanoid Award at
+    RoboCup 2026 Incheon together with eR@sers.
+  focus:
+    - "Home service robots for RoboCup@Home (DSPL since 2024)"
+    - "Task planning and decision-making with LLMs and explainable AI"
+    - "Low-power embedded AI (FPGA, edge devices)"
 
 - id: erasers
   name: "eR@sers"
