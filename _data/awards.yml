@@ -275,6 +275,15 @@
   source: "https://erasers.jp/awards/"
 
 # ---------------------------------------------------------------- SOBITS
+- date: "2026-09"
+  event: "5th Intelligent Home Robotics Challenge (iHR15, Soka University)"
+  scope: other
+  teams: [sobits]
+  entrant: "SOBITS"
+  results:
+    - "2nd place (runner-up)"
+  source: ""   # provided by the team (2026-12-07)
+
 - date: "2026-07"
   event: "RoboCup 2026 Incheon"
   scope: world
@@ -283,6 +292,22 @@
   results:
     - "13th of 24 teams, @Home League"
   source: ""   # provided by the team (2026-11-22); add a public results URL if available
+
+- date: "2026-04"
+  event: "RoboCup Japan Open 2026 (Shiga)"
+  scope: regional
+  teams: [sobits]
+  entrant: "SOBITS"
+  results:
+    - "3rd place, @Home Open Platform League"
+    - "Best Poster Award, @Home Open Platform League"
+    - "3rd place, @Home Domestic Standard Platform League"
+    - "2nd place, @Home DSPL Open Challenge"
+    - "2nd place, @Home Bridge Competition"
+    - "2nd place, @Home Bridge Competition Open Challenge"
+    - "1st place, @SPACE Challenge"
+    - "1st place, @SPACE Challenge Open Category"
+  source: ""   # provided by the team (2026-12-07)
 
 - date: "2025-05"
   event: "RoboCup Japan Open 2025 (Shiga)"
