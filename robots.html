@@ -11,9 +11,7 @@ description: "The robots of tRES: Unitree G1 humanoid and Toyota HSR (Type B)."
     {% for r in site.data.robots %}
     <article class="robot" id="{{ r.id }}" aria-labelledby="{{ r.id }}-title" {% unless forloop.last %}style="margin-bottom:56px"{% endunless %}>
       <div>
-        <div class="media-grid">
-          {% assign has_video = false %}
-          {% for m in r.media %}{% if m.type == "youtube" %}{% assign has_video = true %}{% endif %}{% endfor %}
+        <div class="media-grid{% if r.media.size <= 1 %} media-grid--single{% endif %}">
           {% if r.media.size > 0 %}
             {% for m in r.media %}
               {% if m.type == "youtube" %}
@@ -28,11 +26,9 @@ description: "The robots of tRES: Unitree G1 humanoid and Toyota HSR (Type B)."
               </figure>
               {% endif %}
             {% endfor %}
-            {% unless has_video %}{% capture ph_video %}{{ r.name }} video{% endcapture %}{% include media-placeholder.html label=ph_video caption="Video coming soon." %}{% endunless %}
           {% else %}
-            {% capture ph_photo %}{{ r.name }} photo{% endcapture %}{% capture ph_video %}{{ r.name }} video{% endcapture %}
+            {% capture ph_photo %}{{ r.name }} photo{% endcapture %}
             {% include media-placeholder.html label=ph_photo caption="Photo coming soon." %}
-            {% include media-placeholder.html label=ph_video caption="Video coming soon." %}
           {% endif %}
         </div>
       </div>

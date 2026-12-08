@@ -342,3 +342,6 @@ a.card h3 { color: var(--link); }
 .roster { columns: 2; column-gap: 20px; padding-left: 1.1em; }
 .roster li { break-inside: avoid; }
 @media (max-width: 400px) { .roster { columns: 1; } }
+
+/* A robot with a single photo: one column, kept to a moderate size */
+.media-grid--single { grid-template-columns: 1fr !important; max-width: 400px; }
