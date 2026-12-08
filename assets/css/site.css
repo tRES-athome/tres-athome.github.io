@@ -359,3 +359,7 @@ a.card h3 { color: var(--link); }
 .media-grid--single .media-photo { aspect-ratio: auto; background: none; }
 .media-grid--single .media-photo img { height: auto; object-fit: cover; }
 .media-grid--single figcaption { text-align: center; }
+
+/* Video chapter list */
+.chapters { display: grid; gap: 4px; font-size: .95rem; margin-bottom: 8px; }
+.chapter-time { display: inline-block; min-width: 3.2em; font-variant-numeric: tabular-nums; font-weight: 600; }

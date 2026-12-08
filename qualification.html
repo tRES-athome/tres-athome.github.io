@@ -17,6 +17,10 @@ description: "tRES qualification materials for RoboCup@Home 2027: Team Descripti
         <p>{{ q.description }}</p>
         {% if q.youtube_id and q.youtube_id != "" %}
           <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/{{ q.youtube_id }}" title="{{ q.title | escape }}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+          {% if q.chapters %}
+          <h3 style="font-size:1rem;margin-top:18px">Chapters</h3>
+          <ol class="chapters plain-list">{% for c in q.chapters %}<li><a href="https://youtu.be/{{ q.youtube_id }}?t={{ c.seconds }}"><span class="chapter-time">{{ c.time }}</span></a> {{ c.title }}</li>{% endfor %}</ol>
+          {% endif %}
         {% elsif q.url == "" %}
           {% capture ql %}{{ q.title }}{% endcapture %}
           {% if q.status == "Submitted" %}<p class="muted">Submitted for the RoboCup@Home 2027 qualification.</p>{% else %}{% include media-placeholder.html label=ql caption="Coming soon — this item is in preparation." %}{% endif %}

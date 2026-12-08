@@ -12,10 +12,20 @@ current:
 
   - id: video
     title: "Qualification Video 2027"
-    description: "Our qualification video for RoboCup@Home 2027, showing the Unitree G1 and the Toyota HSR."
+    description: "Our qualification video for RoboCup@Home 2027: the Unitree G1 and Toyota HSR, our open-source ROS 2 framework for the G1, the HRI and Restaurant tasks at RoboCup 2026 Incheon, robot-free 3D mapping, adapting the HSR to domestic environments, and our open-source releases."
     status: "Published"
     url: "https://youtu.be/OkaK6FsDatk"
     youtube_id: "OkaK6FsDatk"   # embeds the video on the page
+    chapters:
+      - { time: "0:00", seconds: 0, title: "Introduction" }
+      - { time: "0:39", seconds: 39, title: "Unitree G1 Hardware Configuration" }
+      - { time: "1:05", seconds: 65, title: "Toyota HSR Hardware & Software" }
+      - { time: "1:20", seconds: 80, title: "Open-Source ROS 2 Framework for Unitree G1" }
+      - { time: "3:04", seconds: 184, title: "RoboCup 2026 Incheon: HRI Task" }
+      - { time: "3:28", seconds: 208, title: "RoboCup 2026 Incheon: Restaurant Task" }
+      - { time: "3:54", seconds: 234, title: "Robot-Free 3D Environment Mapping" }
+      - { time: "4:27", seconds: 267, title: "Adapting Toyota HSR to Domestic Environments" }
+      - { time: "7:31", seconds: 451, title: "Open-Source Releases & Community Contributions" }
 
 # Past qualification materials of the partner teams (links only).
 past:
