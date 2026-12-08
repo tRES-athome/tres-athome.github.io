@@ -451,7 +451,6 @@
   results:
     - "1st place, @Home Education League"
     - "1st place, @Home Simulation League"
-  verify: "Simulation 1st place appears on the SOBITS history page only."
   source: "https://teamsobits.github.io/about.html"
 
 - date: "2017-05"
