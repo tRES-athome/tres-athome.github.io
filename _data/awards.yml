@@ -238,13 +238,12 @@
   source: "https://erasers.jp/awards/"
 
 - date: "2012-06"
-  event: "RoboCup 2012"
+  event: "RoboCup 2012 Mexico City"
   scope: world
   teams: [erasers]
   entrant: "eR@sers"
   results:
     - "2nd place, @Home"
-  verify: "Listed on the eR@sers About page but not on its Awards page."
   source: "https://erasers.jp/about/"
 
 - date: "2010-06"
