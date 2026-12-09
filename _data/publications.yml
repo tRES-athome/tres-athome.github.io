@@ -5,6 +5,7 @@
 #   type:  journal | conference | workshop | book | tdp | talk
 #   url:   paper page, DOI or PDF ("" if none)
 #   pdf:   true if the paper can be downloaded (open access or a PDF link)
+#   page:  optional project page (shown as "Project page")
 #   note:  optional, shown in small print (e.g. "In press")
 
 - year: 2027
@@ -22,7 +23,9 @@
   authors: "Mizuho Okitani, Yoshinobu Hagiwara"
   title: "Multimodal Person Concept Model for Person Identification under Varying Observation Conditions"
   venue: "The 32nd International Symposium on Artificial Life and Robotics (AROB)"
-  url: ""
+  url: "https://arxiv.org/abs/2611.17802"
+  pdf: true
+  page: "https://okitamisan01.github.io/person_concept/"
   note: "In press"
 
 - year: 2027
@@ -107,7 +110,8 @@
   authors: "Lucas Da Mota Bruno, Yoshinobu Hagiwara"
   title: "Design and Evaluation of LLM Chaining-Based Task Planning for General Purpose Service Robots"
   venue: "2026 IEEE 15th Global Conference on Consumer Electronics (GCCE)"
-  url: ""
+  url: "https://arxiv.org/pdf/2609.29043"
+  pdf: true
   note: "In press"
 
 - year: 2026

@@ -30,7 +30,8 @@ description: "Publications of the tRES partner teams (Re@dy, eR@sers, SOBITS) fr
             <p class="tags">
               {% include team-tag.html id=p.team %}
               <span class="badge">{% case p.type %}{% when "journal" %}Journal{% when "conference" %}Conference{% when "workshop" %}Workshop{% when "book" %}Book{% when "tdp" %}Team Description Paper{% when "talk" %}Talk / Presentation{% else %}{{ p.type }}{% endcase %}</span>
-              {% if p.pdf %}{% assign ext = p.url | split: "." | last %}<a class="badge badge-ok" href="{{ p.url }}">{% if ext == "pdf" %}PDF{% else %}Open access{% endif %}<span class="visually-hidden">: {{ p.title }}</span></a>{% endif %}
+              {% if p.pdf %}{% assign ext = p.url | split: "." | last %}<a class="badge badge-ok" href="{{ p.url }}">{% if p.url contains "arxiv.org" %}arXiv{% elsif ext == "pdf" %}PDF{% else %}Open access{% endif %}<span class="visually-hidden">: {{ p.title }}</span></a>{% endif %}
+              {% if p.page %}<a class="badge" href="{{ p.page }}">Project page<span class="visually-hidden">: {{ p.title }}</span></a>{% endif %}
               {% if p.note %}<span class="small muted">{{ p.note }}</span>{% endif %}
             </p>
           </li>
