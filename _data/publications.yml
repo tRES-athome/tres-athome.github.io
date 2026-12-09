@@ -1,6 +1,7 @@
 # Publications of the partner teams (last 5 years; see publications_since in _config.yml).
 # Source: the shared Google Sheet "tRES 業績リスト" (one tab per team). Update the sheet first, then this file.
-# Entries are shown in the order they appear here, grouped by year.
+# Entries are shown in this order: newest first (year, then month). Entries without a month come last in their year.
+#   month: 1-12, publication or presentation month (optional)
 #   team:  ready | erasers | sobits | tres
 #   type:  journal | conference | workshop | book | tdp | talk
 #   url:   paper page, DOI or PDF ("" if none)
@@ -9,15 +10,7 @@
 #   note:  optional, shown in small print (e.g. "In press")
 
 - year: 2027
-  team: sobits
-  type: book
-  authors: "Kosei Demura, Yoshinobu Hagiwara, Yasuhiro Masutani, Jeffrey Tan Too Chuan"
-  title: "Hands-on Introduction to AI Robots : with ROS2 and Python"
-  venue: "Springer Nature"
-  url: ""
-  note: "ISBN-10 9819214580"
-
-- year: 2027
+  month: 1
   team: sobits
   type: conference
   authors: "Mizuho Okitani, Yoshinobu Hagiwara"
@@ -29,6 +22,7 @@
   note: "In press"
 
 - year: 2027
+  month: 1
   team: sobits
   type: conference
   authors: "Zhenyu Wang, Koshiro Suzuki, Yoshinobu Hagiwara"
@@ -37,7 +31,48 @@
   url: ""
   note: "In press"
 
+- year: 2027
+  team: sobits
+  type: book
+  authors: "Kosei Demura, Yoshinobu Hagiwara, Yasuhiro Masutani, Jeffrey Tan Too Chuan"
+  title: "Hands-on Introduction to AI Robots : with ROS2 and Python"
+  venue: "Springer Nature"
+  url: ""
+  note: "ISBN-10 9819214580"
+
 - year: 2026
+  month: 10
+  team: sobits
+  type: conference
+  authors: "Keith Valentin Cardenas, Yoshinobu Hagiwara"
+  title: "Evaluation of RL-Based Tray Balance on Mobile Manipulators in Isaac Sim Using YCB Objects"
+  venue: "2026 IEEE 15th Global Conference on Consumer Electronics (GCCE)"
+  url: ""
+  note: "In press"
+
+- year: 2026
+  month: 10
+  team: sobits
+  type: conference
+  authors: "Kenta Sato, Yoshinobu Hagiwara"
+  title: "Effects of Fine-Tuning Trajectory Count on VLA-Based Deformable Bag Grasping with a Service Robot"
+  venue: "2026 IEEE 15th Global Conference on Consumer Electronics (GCCE)"
+  url: ""
+  note: "In press"
+
+- year: 2026
+  month: 10
+  team: sobits
+  type: conference
+  authors: "Lucas Da Mota Bruno, Yoshinobu Hagiwara"
+  title: "Design and Evaluation of LLM Chaining-Based Task Planning for General Purpose Service Robots"
+  venue: "2026 IEEE 15th Global Conference on Consumer Electronics (GCCE)"
+  url: "https://arxiv.org/pdf/2609.29043"
+  pdf: true
+  note: "In press"
+
+- year: 2026
+  month: 3
   team: ready
   type: conference
   authors: "Yutaro Hirano, Miura Haruki, Yuma Yoshimoto"
@@ -46,6 +81,7 @@
   url: ""
 
 - year: 2026
+  month: 3
   team: ready
   type: conference
   authors: "Raimu Yoshimura, Yuma Yoshimoto"
@@ -54,6 +90,7 @@
   url: ""
 
 - year: 2026
+  month: 3
   team: ready
   type: conference
   authors: "Takashi Akamatsu, Yuma Yoshimoto"
@@ -62,6 +99,7 @@
   url: ""
 
 - year: 2026
+  month: 1
   team: ready
   type: conference
   authors: "Haruki Miura, Yuma Yoshimoto"
@@ -70,6 +108,7 @@
   url: "https://alife-robotics.co.jp/members2025/icarob/index.html"
 
 - year: 2026
+  month: 1
   team: ready
   type: conference
   authors: "Takashi Akamatsu, Yuma Yoshimoto"
@@ -88,34 +127,6 @@
 
 - year: 2026
   team: sobits
-  type: conference
-  authors: "Keith Valentin Cardenas, Yoshinobu Hagiwara"
-  title: "Evaluation of RL-Based Tray Balance on Mobile Manipulators in Isaac Sim Using YCB Objects"
-  venue: "2026 IEEE 15th Global Conference on Consumer Electronics (GCCE)"
-  url: ""
-  note: "In press"
-
-- year: 2026
-  team: sobits
-  type: conference
-  authors: "Kenta Sato, Yoshinobu Hagiwara"
-  title: "Effects of Fine-Tuning Trajectory Count on VLA-Based Deformable Bag Grasping with a Service Robot"
-  venue: "2026 IEEE 15th Global Conference on Consumer Electronics (GCCE)"
-  url: ""
-  note: "In press"
-
-- year: 2026
-  team: sobits
-  type: conference
-  authors: "Lucas Da Mota Bruno, Yoshinobu Hagiwara"
-  title: "Design and Evaluation of LLM Chaining-Based Task Planning for General Purpose Service Robots"
-  venue: "2026 IEEE 15th Global Conference on Consumer Electronics (GCCE)"
-  url: "https://arxiv.org/pdf/2609.29043"
-  pdf: true
-  note: "In press"
-
-- year: 2026
-  team: sobits
   type: tdp
   authors: "Team SOBITS"
   title: "SOBITS 2026 Team Description Paper"
@@ -124,6 +135,7 @@
   pdf: true
 
 - year: 2025
+  month: 10
   team: ready
   type: conference
   authors: "Rion Yofu, Takashi Akamatsu, Yuma Yoshimoto"
@@ -132,6 +144,7 @@
   url: ""
 
 - year: 2025
+  month: 10
   team: ready
   type: conference
   authors: "Shunnosuke Sakamoto, Rion Yofu, Yuma Yoshimoto"
@@ -140,6 +153,7 @@
   url: ""
 
 - year: 2025
+  month: 9
   team: ready
   type: conference
   authors: "Yuma Yoshimoto, Rion Yofu, Takumi Yoshihara, Mike Kawamata, Rema Takemori, Hiro Yoshitake"
@@ -148,6 +162,36 @@
   url: ""
 
 - year: 2025
+  month: 9
+  team: sobits
+  type: workshop
+  authors: "Keith Valentin Cardenas, Jiahao Sim, Yoshinobu Hagiwara, Yongwoon Choi"
+  title: "SOBIT LIGHT: An Accessible Open MoMa for data collection"
+  venue: "CoRL 2025 Workshop on Open Hardware, Korea"
+  url: ""
+  note: "Accepted"
+
+- year: 2025
+  month: 9
+  team: sobits
+  type: conference
+  authors: "J. Sim, Y. Hagiwara, Y. Choi"
+  title: "Small Obstacle-Aware Person-Following for Mobile Robots Using Vision-Based Segmentation"
+  venue: "2025 IEEE 14th Global Conference on Consumer Electronics (GCCE), Osaka, Japan"
+  url: "https://ieeexplore.ieee.org/abstract/document/11275154"
+  pdf: true
+
+- year: 2025
+  month: 6
+  team: erasers
+  type: journal
+  authors: "Yoshiaki Mizuchi, Tetsunari Inamura"
+  title: "Interaction Quality Evaluation in Guiding Human Daily Life Behavior"
+  venue: "Journal of Robotics and Mechatronics, 37(3), 604–613"
+  url: "https://www.fujipress.jp/jrm/rb/robot003700030604/"
+
+- year: 2025
+  month: 5
   team: ready
   type: conference
   authors: "Ginga Kise, Yuma Yoshimoto"
@@ -156,6 +200,7 @@
   url: ""
 
 - year: 2025
+  month: 5
   team: ready
   type: conference
   authors: "Haruki Miura, Rion Yofu, Yuma Yoshimoto"
@@ -164,6 +209,16 @@
   url: ""
 
 - year: 2025
+  month: 4
+  team: erasers
+  type: journal
+  authors: "Tetsunari Inamura, Hiroki Yamada, Kazumi Morinaga, Natsuki Yamanobe, Ryo Hanai, Yukiyasu Domae"
+  title: "Development and Evaluation of a Human-Robot Collaborative Training System for Retail Stores Using Virtual Reality and Digital Twin Technologies"
+  venue: "Journal of Robotics and Mechatronics, 37(2), 478–487"
+  url: "https://www.fujipress.jp/jrm/rb/robot003700020478/"
+
+- year: 2025
+  month: 3
   team: ready
   type: conference
   authors: "Rion Yofu, Yuma Yoshimoto"
@@ -172,6 +227,7 @@
   url: ""
 
 - year: 2025
+  month: 3
   team: ready
   type: conference
   authors: "Ryoma Kajiki, Rion Yofu, Tomoaki Fujino, Akinobu Mizutani, Hakaru Tamukoh, Yuma Yoshimoto"
@@ -180,6 +236,7 @@
   url: ""
 
 - year: 2025
+  month: 3
   team: ready
   type: conference
   authors: "Takashi Akamatsu, Yuma Yoshimoto"
@@ -188,6 +245,7 @@
   url: ""
 
 - year: 2025
+  month: 3
   team: ready
   type: conference
   authors: "Haruto Ozaki, Yuma Yoshimoto"
@@ -196,6 +254,16 @@
   url: ""
 
 - year: 2025
+  month: 3
+  team: erasers
+  type: conference
+  authors: "Gai Nakatogawa, Sansei Hori"
+  title: "Adaptive Object Detection and Segmentation System for ROS2 using YOLO-World and SAM"
+  venue: "The 6th International Symposium on Neuromorphic AI Hardware, P1-25, Kitakyushu, Japan"
+  url: ""
+
+- year: 2025
+  month: 2
   team: ready
   type: conference
   authors: "Haruki Miura, Rion Yofu, Yuma Yoshimoto"
@@ -205,30 +273,7 @@
   pdf: true
 
 - year: 2025
-  team: erasers
-  type: conference
-  authors: "Gai Nakatogawa, Sansei Hori"
-  title: "Adaptive Object Detection and Segmentation System for ROS2 using YOLO-World and SAM"
-  venue: "The 6th International Symposium on Neuromorphic AI Hardware, P1-25, Kitakyushu, Japan"
-  url: ""
-
-- year: 2025
-  team: erasers
-  type: journal
-  authors: "Yoshiaki Mizuchi, Tetsunari Inamura"
-  title: "Interaction Quality Evaluation in Guiding Human Daily Life Behavior"
-  venue: "Journal of Robotics and Mechatronics, 37(3), 604–613"
-  url: "https://www.fujipress.jp/jrm/rb/robot003700030604/"
-
-- year: 2025
-  team: erasers
-  type: journal
-  authors: "Tetsunari Inamura, Hiroki Yamada, Kazumi Morinaga, Natsuki Yamanobe, Ryo Hanai, Yukiyasu Domae"
-  title: "Development and Evaluation of a Human-Robot Collaborative Training System for Retail Stores Using Virtual Reality and Digital Twin Technologies"
-  venue: "Journal of Robotics and Mechatronics, 37(2), 478–487"
-  url: "https://www.fujipress.jp/jrm/rb/robot003700020478/"
-
-- year: 2025
+  month: 1
   team: erasers
   type: conference
   authors: "Yoshiaki Mizuchi, Taisuke Kobayashi, Tetsunari Inamura"
@@ -245,25 +290,8 @@
   url: "https://ieeexplore.ieee.org/iel8/6287639/6514899/11311990.pdf"
   pdf: true
 
-- year: 2025
-  team: sobits
-  type: workshop
-  authors: "Keith Valentin Cardenas, Jiahao Sim, Yoshinobu Hagiwara, Yongwoon Choi"
-  title: "SOBIT LIGHT: An Accessible Open MoMa for data collection"
-  venue: "CoRL 2025 Workshop on Open Hardware, Korea"
-  url: ""
-  note: "Accepted"
-
-- year: 2025
-  team: sobits
-  type: conference
-  authors: "J. Sim, Y. Hagiwara, Y. Choi"
-  title: "Small Obstacle-Aware Person-Following for Mobile Robots Using Vision-Based Segmentation"
-  venue: "2025 IEEE 14th Global Conference on Consumer Electronics (GCCE), Osaka, Japan"
-  url: "https://ieeexplore.ieee.org/abstract/document/11275154"
-  pdf: true
-
 - year: 2024
+  month: 11
   team: ready
   type: conference
   authors: "Maiku Kawamata, Yuma Yoshimoto"
@@ -272,6 +300,7 @@
   url: ""
 
 - year: 2024
+  month: 11
   team: ready
   type: conference
   authors: "Takumi Yoshihara, Shun Yonehara, Yuma Yoshimoto"
@@ -280,54 +309,7 @@
   url: ""
 
 - year: 2024
-  team: ready
-  type: conference
-  authors: "Takumi Yoshihara, Shun Yonehara, Yuma Yoshimoto"
-  title: "Differences in Generating an Action Plan Depending on the Type of LLMs"
-  venue: "The 5th International Symposium on Neuromorphic AI Hardware, P1-27, Kitakyushu, Japan, March 1-2, 2024"
-  url: ""
-
-- year: 2024
-  team: ready
-  type: conference
-  authors: "Maiku Kawamata, Yuma Yoshimoto"
-  title: "Development of an Algorithm to Estimate the State of Raised Hands"
-  venue: "The 5th International Symposium on Neuromorphic AI Hardware, P1-28, Kitakyushu, Japan, March 1-2, 2024"
-  url: ""
-
-- year: 2024
-  team: ready
-  type: conference
-  authors: "Youhei Horii, Yuma Yoshimoto"
-  title: "Object Grasping Direction Estimation System Using SAM"
-  venue: "The 5th International Symposium on Neuromorphic AI Hardware, P2-24, Kitakyushu, Japan, March 1-2, 2024"
-  url: ""
-
-- year: 2024
-  team: ready
-  type: conference
-  authors: "Ginga Kise, Yuma Yoshimoto"
-  title: "Development of a Toolchain for Comparing the Effectiveness of Data Augmentation"
-  venue: "The 5th International Symposium on Neuromorphic AI Hardware, P2-25, Kitakyushu, Japan, March 1-2, 2024"
-  url: ""
-
-- year: 2024
-  team: ready
-  type: conference
-  authors: "Rion Yofu, Yuma Yoshimoto"
-  title: "Development of a Tidying-up Robot Capable of Recognizing Unlearned Objects"
-  venue: "The 5th International Symposium on Neuromorphic AI Hardware, P2-28, Kitakyushu, Japan, March 1-2, 2024"
-  url: ""
-
-- year: 2024
-  team: ready
-  type: conference
-  authors: "Yuma Yoshimoto, Mizuki Kawashima, Shun Yonehara"
-  title: "Offloading Intellectual Processing from Home Service Robots to Edge Devices"
-  venue: "The 2024 International Conference on Artificial Life and Robotics (ICAROB2024), OS15-6, Oita, Japan, February 22-25, 2024"
-  url: ""
-
-- year: 2024
+  month: 11
   team: sobits
   type: conference
   authors: "K. Valentin, Y. Hagiwara, Y. Choi"
@@ -336,6 +318,7 @@
   url: ""
 
 - year: 2024
+  month: 11
   team: sobits
   type: conference
   authors: "F. Ono, Y. Hagiwara, Y. Choi"
@@ -344,6 +327,7 @@
   url: ""
 
 - year: 2024
+  month: 9
   team: sobits
   type: talk
   authors: "K. Valentin, Y. Choi"
@@ -353,6 +337,7 @@
   pdf: true
 
 - year: 2024
+  month: 9
   team: sobits
   type: talk
   authors: "K. Valentin, J. Sim, F. Ono, K. Suzuki, J. Lee, Y. Hagiwara, Y. Choi"
@@ -361,6 +346,7 @@
   url: ""
 
 - year: 2024
+  month: 7
   team: sobits
   type: tdp
   authors: "K. Valentin, J. Sim, Y. Choi, et al."
@@ -369,21 +355,77 @@
   url: "https://teamsobits.github.io/pdf/SOBITS_2024_Team_Description_Paper.pdf"
   pdf: true
 
-- year: 2023
+- year: 2024
+  month: 3
   team: ready
   type: conference
-  authors: "Yuma Yoshimoto, Hakaru Tamukoh"
-  title: "Pose Detection for Flexible-Indefinite Objects using Pseudo-Bone Data"
-  venue: "The 2023 International Conference on Artificial Life and Robotics (ICAROB2023), OS17-1, Online, February 9-12, 2023"
+  authors: "Takumi Yoshihara, Shun Yonehara, Yuma Yoshimoto"
+  title: "Differences in Generating an Action Plan Depending on the Type of LLMs"
+  venue: "The 5th International Symposium on Neuromorphic AI Hardware, P1-27, Kitakyushu, Japan, March 1-2, 2024"
+  url: ""
+
+- year: 2024
+  month: 3
+  team: ready
+  type: conference
+  authors: "Maiku Kawamata, Yuma Yoshimoto"
+  title: "Development of an Algorithm to Estimate the State of Raised Hands"
+  venue: "The 5th International Symposium on Neuromorphic AI Hardware, P1-28, Kitakyushu, Japan, March 1-2, 2024"
+  url: ""
+
+- year: 2024
+  month: 3
+  team: ready
+  type: conference
+  authors: "Youhei Horii, Yuma Yoshimoto"
+  title: "Object Grasping Direction Estimation System Using SAM"
+  venue: "The 5th International Symposium on Neuromorphic AI Hardware, P2-24, Kitakyushu, Japan, March 1-2, 2024"
+  url: ""
+
+- year: 2024
+  month: 3
+  team: ready
+  type: conference
+  authors: "Ginga Kise, Yuma Yoshimoto"
+  title: "Development of a Toolchain for Comparing the Effectiveness of Data Augmentation"
+  venue: "The 5th International Symposium on Neuromorphic AI Hardware, P2-25, Kitakyushu, Japan, March 1-2, 2024"
+  url: ""
+
+- year: 2024
+  month: 3
+  team: ready
+  type: conference
+  authors: "Rion Yofu, Yuma Yoshimoto"
+  title: "Development of a Tidying-up Robot Capable of Recognizing Unlearned Objects"
+  venue: "The 5th International Symposium on Neuromorphic AI Hardware, P2-28, Kitakyushu, Japan, March 1-2, 2024"
+  url: ""
+
+- year: 2024
+  month: 2
+  team: ready
+  type: conference
+  authors: "Yuma Yoshimoto, Mizuki Kawashima, Shun Yonehara"
+  title: "Offloading Intellectual Processing from Home Service Robots to Edge Devices"
+  venue: "The 2024 International Conference on Artificial Life and Robotics (ICAROB2024), OS15-6, Oita, Japan, February 22-25, 2024"
   url: ""
 
 - year: 2023
+  month: 5
   team: erasers
   type: journal
   authors: "Tetsunari Inamura"
   title: "Digital Twin of Experience for Human–Robot Collaboration Through Virtual Reality"
   venue: "International Journal of Automation Technology, 17(3), 284–291"
   url: "https://www.fujipress.jp/ijat/au/ijate001700030284/"
+
+- year: 2023
+  month: 2
+  team: ready
+  type: conference
+  authors: "Yuma Yoshimoto, Hakaru Tamukoh"
+  title: "Pose Detection for Flexible-Indefinite Objects using Pseudo-Bone Data"
+  venue: "The 2023 International Conference on Artificial Life and Robotics (ICAROB2023), OS17-1, Online, February 9-12, 2023"
+  url: ""
 
 - year: 2023
   team: sobits
@@ -394,6 +436,7 @@
   url: ""
 
 - year: 2022
+  month: 12
   team: ready
   type: conference
   authors: "Yuma Yoshimoto, Hakaru Tamukoh"
@@ -402,6 +445,7 @@
   url: ""
 
 - year: 2022
+  month: 12
   team: ready
   type: conference
   authors: "Yuma Yoshimoto, Hakaru Tamukoh"
@@ -410,14 +454,17 @@
   url: ""
 
 - year: 2022
-  team: erasers
+  month: 3
+  team: sobits
   type: journal
-  authors: "Yoshiaki Mizuchi, Hiroki Yamada, Tetsunari Inamura"
-  title: "Evaluation of an Online Human-Robot Interaction Competition Platform based on Virtual Reality – Case Study in RCAP2021"
-  venue: "Advanced Robotics, 37(8), 510–517"
-  url: "https://www.tandfonline.com/doi/full/10.1080/01691864.2022.2145235"
+  authors: "Yoshinobu Hagiwara, Kazuma Furukawa, Akira Taniguchi, Tadahiro Taniguchi"
+  title: "Multiagent Multimodal Categorization for Symbol Emergence: Emergent Communication via Interpersonal Cross-modal Inference"
+  venue: "Advanced Robotics, Vol. 36, Issue 5-6, pp. 239-260"
+  url: "https://www.tandfonline.com/doi/full/10.1080/01691864.2022.2029721"
+  pdf: true
 
 - year: 2022
+  month: 1
   team: erasers
   type: conference
   authors: "Yoshiaki Mizuchi, Kouichi Iwami, Tetsunari Inamura"
@@ -426,13 +473,12 @@
   url: "https://ieeexplore.ieee.org/document/9708824"
 
 - year: 2022
-  team: sobits
+  team: erasers
   type: journal
-  authors: "Yoshinobu Hagiwara, Kazuma Furukawa, Akira Taniguchi, Tadahiro Taniguchi"
-  title: "Multiagent Multimodal Categorization for Symbol Emergence: Emergent Communication via Interpersonal Cross-modal Inference"
-  venue: "Advanced Robotics, Vol. 36, Issue 5-6, pp. 239-260"
-  url: "https://www.tandfonline.com/doi/full/10.1080/01691864.2022.2029721"
-  pdf: true
+  authors: "Yoshiaki Mizuchi, Hiroki Yamada, Tetsunari Inamura"
+  title: "Evaluation of an Online Human-Robot Interaction Competition Platform based on Virtual Reality – Case Study in RCAP2021"
+  venue: "Advanced Robotics, 37(8), 510–517"
+  url: "https://www.tandfonline.com/doi/full/10.1080/01691864.2022.2145235"
 
 - year: 2022
   team: sobits
