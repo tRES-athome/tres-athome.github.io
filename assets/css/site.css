@@ -363,3 +363,6 @@ a.card h3 { color: var(--link); }
 /* Video chapter list */
 .chapters { display: grid; gap: 4px; font-size: .95rem; margin-bottom: 8px; }
 .chapter-time { display: inline-block; min-width: 3.2em; font-variant-numeric: tabular-nums; font-weight: 600; }
+
+/* English translation shown after a Japanese title */
+.title-en { font-weight: 400; color: var(--muted); }

@@ -3,7 +3,7 @@ layout: default
 title: Publications
 permalink: /publications/
 kicker: Publications
-lead: "Publications by the partner teams from the last five years. Each entry shows which team it comes from. Where available, titles link to the paper page or a downloadable PDF."
+lead: "Publications by the partner teams from the last five years. Each entry shows which team it comes from. Where available, titles link to the paper page or a downloadable PDF. Japanese-language papers are listed with their original title and an English translation in brackets."
 description: "Publications of the tRES partner teams (Re@dy, eR@sers, SOBITS) from the last five years."
 ---
 {% assign since = site.publications_since %}
@@ -25,13 +25,14 @@ description: "Publications of the tRES partner teams (Re@dy, eR@sers, SOBITS) fr
         <ol class="entry-list" reversed>
           {% for p in pubs %}{% if p.year == y %}
           <li class="entry" data-team="{{ p.team }}">
-            <p class="entry-title">{% if p.url != "" %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</p>
-            {% capture yr %}{{ p.year }}{% endcapture %}<p class="entry-sub">{{ p.authors }}<br><em>{{ p.venue }}</em>{% unless p.venue contains yr %}, {{ p.year }}{% endunless %}.</p>
+            <p class="entry-title">{% if p.url != "" %}<a href="{{ p.url }}"{% if p.lang %} lang="{{ p.lang }}"{% endif %}>{{ p.title }}</a>{% elsif p.lang %}<span lang="{{ p.lang }}">{{ p.title }}</span>{% else %}{{ p.title }}{% endif %}{% if p.title_en %} <span class="title-en">[{{ p.title_en }}]</span>{% endif %}</p>
+            {% capture yr %}{{ p.year }}{% endcapture %}<p class="entry-sub">{% if p.lang %}<span lang="{{ p.lang }}">{{ p.authors }}</span>{% else %}{{ p.authors }}{% endif %}<br><em>{{ p.venue }}</em>{% unless p.venue contains yr %}, {{ p.year }}{% endunless %}.</p>
             <p class="tags">
               {% include team-tag.html id=p.team %}
               <span class="badge">{% case p.type %}{% when "journal" %}Journal{% when "conference" %}Conference{% when "workshop" %}Workshop{% when "book" %}Book{% when "tdp" %}Team Description Paper{% when "talk" %}Talk / Presentation{% else %}{{ p.type }}{% endcase %}</span>
               {% if p.pdf %}{% assign ext = p.url | split: "." | last %}<a class="badge badge-ok" href="{{ p.url }}">{% if p.url contains "arxiv.org" %}arXiv{% elsif ext == "pdf" %}PDF{% else %}Open access{% endif %}<span class="visually-hidden">: {{ p.title }}</span></a>{% endif %}
               {% if p.page %}<a class="badge" href="{{ p.page }}">Project page<span class="visually-hidden">: {{ p.title }}</span></a>{% endif %}
+              {% if p.lang == "ja" %}<span class="badge">In Japanese</span>{% endif %}
               {% if p.note %}<span class="small muted">{{ p.note }}</span>{% endif %}
             </p>
           </li>

@@ -7,6 +7,7 @@
 #   url:   paper page, DOI or PDF ("" if none)
 #   pdf:   true if the paper can be downloaded (open access or a PDF link)
 #   page:  optional project page (shown as "Project page")
+#   lang:  "ja" for Japanese-language entries; title and authors as published, title_en = English translation
 #   note:  optional, shown in small print (e.g. "In press")
 
 - year: 2027
@@ -41,13 +42,24 @@
   note: "ISBN-10 9819214580"
 
 - year: 2026
+  month: 11
+  team: sobits
+  type: conference
+  lang: ja
+  authors: "花嶋 優作, 伊東 千紗, 野間 春生, 崔 龍雲"
+  title: "袋容器の開けやすさ評価に向けた接触力プロフィール可視化システムの基礎的検討"
+  title_en: "A preliminary study of a contact-force profile visualization system for evaluating how easy bag containers are to open"
+  venue: "The 37th Haptics Research Meeting (VRSJ SIG-Haptics)"
+  url: "https://sighaptics.vrsj.org/event/sig/37"
+
+- year: 2026
   month: 10
   team: sobits
   type: conference
   authors: "Keith Valentin Cardenas, Yoshinobu Hagiwara"
   title: "Evaluation of RL-Based Tray Balance on Mobile Manipulators in Isaac Sim Using YCB Objects"
   venue: "2026 IEEE 15th Global Conference on Consumer Electronics (GCCE)"
-  url: ""
+  url: "https://www.ieee-gcce.org/2026/program.html"
   note: "In press"
 
 - year: 2026
@@ -57,19 +69,107 @@
   authors: "Kenta Sato, Yoshinobu Hagiwara"
   title: "Effects of Fine-Tuning Trajectory Count on VLA-Based Deformable Bag Grasping with a Service Robot"
   venue: "2026 IEEE 15th Global Conference on Consumer Electronics (GCCE)"
-  url: ""
+  url: "https://www.ieee-gcce.org/2026/program.html"
   note: "In press"
 
 - year: 2026
   month: 10
   team: sobits
   type: conference
-  authors: "Lucas Da Mota Bruno, Yoshinobu Hagiwara"
+  authors: "Lucas Da Mota Bruno, Jiahao Sim, Yoshinobu Hagiwara"
   title: "Design and Evaluation of LLM Chaining-Based Task Planning for General Purpose Service Robots"
   venue: "2026 IEEE 15th Global Conference on Consumer Electronics (GCCE)"
   url: "https://arxiv.org/pdf/2609.29043"
   pdf: true
   note: "In press"
+
+- year: 2026
+  month: 9
+  team: sobits
+  type: conference
+  lang: ja
+  authors: "沖谷 瑞保, 萩原 良信"
+  title: "マルチモーダル人物概念モデルを用いた変動観測条件下における人物識別の評価"
+  title_en: "Evaluation of person identification under varying observation conditions using a multimodal person concept model"
+  venue: "The 15th Intelligent Home Robotics Research Meeting (iHR15), RSJ"
+  url: "https://www.i-homerobotics.org/activity/iHR15"
+
+- year: 2026
+  month: 9
+  team: sobits
+  type: conference
+  lang: ja
+  authors: "花嶋 優作, 山崎 大志, 崔 龍雲, 金 英福"
+  title: "i-Line HOPS：繰返し接触動作に耐え得るロボットハンド用触覚デバイスの開発 ―接触部とセンサエレメントのデカップリングによる接触部非電気化・耐破損構造の提案―"
+  title_en: "i-Line HOPS: A tactile device for robot hands that withstands repeated contact — a non-electrified, damage-resistant contact structure by decoupling the contact part from the sensor element"
+  venue: "The 15th Intelligent Home Robotics Research Meeting (iHR15), RSJ"
+  url: "https://www.i-homerobotics.org/activity/iHR15"
+
+- year: 2026
+  month: 9
+  team: sobits
+  type: conference
+  lang: ja
+  authors: "LUCAS DA MOTA BRUNO, 萩原 良信"
+  title: "汎用生活支援ロボットのための長期タスクプランニングにおけるLLMチェイニングの有効性評価"
+  title_en: "Evaluating the effectiveness of LLM chaining in long-horizon task planning for general-purpose service robots"
+  venue: "The 44th Annual Conference of the Robotics Society of Japan (RSJ 2026)"
+  url: "https://ac.rsj-web.org/2026/program-schedule/"
+
+- year: 2026
+  month: 9
+  team: sobits
+  type: conference
+  lang: ja
+  authors: "Keith Valentin Cardenas, 小野 郁哉, 鈴木 幸志郎, 花嶋 優作, Jiahao Sim, Joo-Ho Lee, 塚田 太郎, 佐藤 健太, 池田 勇輝, 萩原 良信, 崔 龍雲"
+  title: "ロボット基盤モデルのためのオープン双腕モバイルマニピュレータの開発"
+  title_en: "Development of an open dual-arm mobile manipulator for robot foundation models"
+  venue: "The 44th Annual Conference of the Robotics Society of Japan (RSJ 2026)"
+  url: "https://ac.rsj-web.org/2026/program-schedule/"
+
+- year: 2026
+  month: 9
+  team: sobits
+  type: conference
+  lang: ja
+  authors: "花嶋 優作, 山崎 大志, 崔 龍雲, 金 英福"
+  title: "液圧検知型ヘテロコア光ファイバセンサを用いた触覚デバイスによる基本応答特性と表面凹凸認識の検討"
+  title_en: "Basic response characteristics and surface-texture recognition of a tactile device using a liquid-pressure-sensing hetero-core optical fiber sensor"
+  venue: "The 44th Annual Conference of the Robotics Society of Japan (RSJ 2026)"
+  url: "https://ac.rsj-web.org/2026/program-schedule/"
+
+- year: 2026
+  month: 9
+  team: sobits
+  type: conference
+  lang: ja
+  authors: "鈴木 輝人, 萩原 良信"
+  title: "ScratchとUnityを連携させた初学者向けロボットプログラミング学習システムの構築と評価"
+  title_en: "Building and evaluating a robot programming learning system for beginners that links Scratch and Unity"
+  venue: "The 44th Annual Conference of the Robotics Society of Japan (RSJ 2026)"
+  url: "https://ac.rsj-web.org/2026/program-schedule/"
+
+- year: 2026
+  month: 9
+  team: sobits
+  type: conference
+  lang: ja
+  authors: "沖谷 瑞保, 萩原 良信"
+  title: "マルチモーダル人物概念モデルを用いた変動観測条件下における人物識別の評価"
+  title_en: "Evaluation of person identification under varying observation conditions using a multimodal person concept model"
+  venue: "The 44th Annual Conference of the Robotics Society of Japan (RSJ 2026)"
+  url: "https://ac.rsj-web.org/2026/program-schedule/"
+
+- year: 2026
+  month: 9
+  team: sobits
+  type: conference
+  lang: ja
+  authors: "保坂 優子, 崔 龍雲, 萩原 良信, 水地 良明"
+  title: "実機ロボット教材SOBIT-Beginを用いた計算論的思考力（CT）の育成と評価"
+  title_en: "Fostering and evaluating computational thinking (CT) with SOBIT-Begin, a physical robot teaching material"
+  venue: "The 44th Annual Conference of the Robotics Society of Japan (RSJ 2026)"
+  url: "https://ac.rsj-web.org/2026/program-schedule/"
 
 - year: 2026
   month: 3
@@ -97,6 +197,17 @@
   title: "Development of an Action Planning System Using Explainable AI for Home Service Robots"
   venue: "The 8th International Symposium on Neuromorphic AI Hardware, P2-34, Kokura, Kitakyushu, Japan, March 6-8, 2026"
   url: ""
+
+- year: 2026
+  month: 2
+  team: sobits
+  type: conference
+  lang: ja
+  authors: "佐藤 健太, 重森 正夫, 花嶋 優作, Keith Valentin Cardenas, LEE Junho, 萩原 良信, 崔 龍雲"
+  title: "ロボット基盤モデル活用に向けたオープンモバイルマニピュレータ開発"
+  title_en: "Development of an open mobile manipulator for using robot foundation models"
+  venue: "The 14th Intelligent Home Robotics Research Meeting (iHR14), RSJ"
+  url: "https://www.i-homerobotics.org/activity/iHR14"
 
 - year: 2026
   month: 1
@@ -182,6 +293,39 @@
   pdf: true
 
 - year: 2025
+  month: 9
+  team: sobits
+  type: conference
+  lang: ja
+  authors: "SIM Jiahao, 萩原 良信, 崔 龍雲"
+  title: "ロボットにおける人物追従のための走行可能領域のセグメンテーション手法"
+  title_en: "A traversable-region segmentation method for person following by robots"
+  venue: "The 43rd Annual Conference of the Robotics Society of Japan (RSJ 2025)"
+  url: ""
+
+- year: 2025
+  month: 9
+  team: sobits
+  type: conference
+  lang: ja
+  authors: "VALENTIN Keith, SIM Jiahao, 佐藤 健太, LEE Junho, 萩原 良信, 崔 龍雲"
+  title: "SOBIT LIGHT：データ収集のためのオープンマニピュレータ"
+  title_en: "SOBIT LIGHT: An open manipulator for data collection"
+  venue: "The 43rd Annual Conference of the Robotics Society of Japan (RSJ 2025)"
+  url: ""
+
+- year: 2025
+  month: 9
+  team: sobits
+  type: conference
+  lang: ja
+  authors: "小野 郁哉, 崔 龍雲"
+  title: "四輪独立駆動型全方向移動ロボットを用いたMPPI制御による歩行者回避"
+  title_en: "Pedestrian avoidance with MPPI control on a four-wheel independently driven omnidirectional mobile robot"
+  venue: "The 43rd Annual Conference of the Robotics Society of Japan (RSJ 2025)"
+  url: ""
+
+- year: 2025
   month: 6
   team: erasers
   type: journal
@@ -189,6 +333,17 @@
   title: "Interaction Quality Evaluation in Guiding Human Daily Life Behavior"
   venue: "Journal of Robotics and Mechatronics, 37(3), 604–613"
   url: "https://www.fujipress.jp/jrm/rb/robot003700030604/"
+
+- year: 2025
+  month: 6
+  team: sobits
+  type: conference
+  lang: ja
+  authors: "花嶋 優作, 山崎 大志, 崔 龍雲"
+  title: "ヘテロコア光ファイバセンサを用いた触覚デバイスの開発"
+  title_en: "Development of a tactile device using a hetero-core optical fiber sensor"
+  venue: "JSME Conference on Robotics and Mechatronics 2025 (ROBOMECH 2025), 1A1-T01"
+  url: ""
 
 - year: 2025
   month: 5
@@ -327,6 +482,50 @@
   url: ""
 
 - year: 2024
+  month: 11
+  team: sobits
+  type: conference
+  lang: ja
+  authors: "小椋 正志, 萩原 良信, 崔 龍雲"
+  title: "能動的な場所概念獲得におけるGMVAEによる表現学習の評価"
+  title_en: "Evaluation of representation learning with a GMVAE for active place-concept acquisition"
+  venue: "SICE Symposium on Systems and Information 2024 (SSI2024), GS02-9"
+  url: "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202502234613650783"
+
+- year: 2024
+  month: 11
+  team: sobits
+  type: conference
+  lang: ja
+  authors: "山田 廉, 崔 龍雲"
+  title: "モバイルマニピュレータにおける物体のクラスタリングを考慮した把持姿勢抽出"
+  title_en: "Grasp pose extraction considering object clustering for a mobile manipulator"
+  venue: "The 12th Intelligent Home Robotics Research Meeting (iHR12), RSJ"
+  url: "https://www.i-homerobotics.org/activity/iHR12"
+
+- year: 2024
+  month: 11
+  team: sobits
+  type: conference
+  lang: ja
+  authors: "大森 秀之, 崔 龍雲"
+  title: "Segment Anything Model とMiniCPM-V を用いた基盤モデルによる投入口を持つ物体の検出"
+  title_en: "Detecting objects with insertion openings using the foundation models Segment Anything Model and MiniCPM-V"
+  venue: "The 12th Intelligent Home Robotics Research Meeting (iHR12), RSJ"
+  url: "https://www.i-homerobotics.org/activity/iHR12"
+
+- year: 2024
+  month: 11
+  team: sobits
+  type: talk
+  lang: ja
+  authors: "K. Valentin, 鈴木 幸志郎, 山田 廉, 崔 龍雲"
+  title: "家庭環境におけるユーザーからの指示達成のための自律制御ーその実現に向けた課題ー"
+  title_en: "Autonomous control for carrying out user instructions in home environments: challenges toward its realization"
+  venue: "HSR Community 2024 General Meeting"
+  url: ""
+
+- year: 2024
   month: 9
   team: sobits
   type: talk
@@ -346,6 +545,55 @@
   url: ""
 
 - year: 2024
+  month: 9
+  team: sobits
+  type: conference
+  lang: ja
+  authors: "大熊 裕樹, 萩原 良信, 崔 龍雲"
+  title: "ロボット間におけるM-H Naming Gameを用いた場所に関する記号の共有"
+  title_en: "Sharing place-related symbols between robots using the M-H Naming Game"
+  venue: "The 42nd Annual Conference of the Robotics Society of Japan (RSJ 2024), 1D3-01"
+  url: "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202402267756980598"
+
+- year: 2024
+  month: 9
+  team: sobits
+  type: conference
+  lang: ja
+  authors: "小林 浩章, 萩原 良信, 崔 龍雲"
+  title: "新規環境における学習データ削減のための場所概念に基づくマルチロボット知識転移システム"
+  title_en: "A place-concept-based multi-robot knowledge transfer system for reducing training data in new environments"
+  venue: "The 42nd Annual Conference of the Robotics Society of Japan (RSJ 2024), 1H2-02"
+  url: "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202402263914735486"
+
+- year: 2024
+  month: 9
+  team: sobits
+  type: talk
+  authors: "K. Suzuki, F. Ono, K. Valentin, J. Sim, J. Lee, Y. Hagiwara, Y. Choi"
+  title: "SOBIT LIGHT, the latest SOBITS-developed mobile manipulator for indoor task support"
+  venue: "RoboCup Malaysia Open 2024 @Home, Education League Poster Session"
+  url: ""
+
+- year: 2024
+  month: 9
+  team: sobits
+  type: talk
+  authors: "J. Sim, K. Valentin, F. Ono, K. Suzuki, J. Lee, Y. Hagiwara, Y. Choi"
+  title: "Home Accident Assistance using Action-based Detachable Mobile Robot"
+  venue: "RoboCup Malaysia Open 2024 @Home, Education League Open Challenge"
+  url: ""
+
+- year: 2024
+  month: 9
+  team: sobits
+  type: tdp
+  authors: "K. Valentin, J. Sim, F. Ono, K. Suzuki, J. Lee, Y. Hagiwara, Y. Choi"
+  title: "SOBITS Team Description Paper for RoboCup Malaysia Open 2024"
+  venue: "RoboCup Malaysia Open 2024 @Home"
+  url: ""
+
+- year: 2024
   month: 7
   team: sobits
   type: tdp
@@ -354,6 +602,70 @@
   venue: "RoboCup 2024 Eindhoven, @Home"
   url: "https://teamsobits.github.io/pdf/SOBITS_2024_Team_Description_Paper.pdf"
   pdf: true
+
+- year: 2024
+  month: 5
+  team: sobits
+  type: talk
+  authors: "Y. Hanajima, Team SOBITS"
+  title: "SOBIT PRO introduction by Team SOBITS"
+  venue: "RoboCup Japan Open 2024 @Home, Open Platform League (OPL) Poster Session"
+  url: ""
+
+- year: 2024
+  month: 5
+  team: sobits
+  type: talk
+  lang: ja
+  authors: "J. Sim, Team SOBITS"
+  title: "微小物体の回避機能を搭載した人物追従システムの開発"
+  title_en: "Development of a person-following system with small-obstacle avoidance"
+  venue: "RoboCup Japan Open 2024 @Home, Open Platform League (OPL) Open Challenge"
+  url: ""
+
+- year: 2024
+  month: 5
+  team: sobits
+  type: talk
+  lang: ja
+  authors: "K. Suzuki, Team SOBITS"
+  title: "テレイグジスタンスシステムにおける操作性の調査"
+  title_en: "Investigating operability in a telexistence system"
+  venue: "RoboCup Japan Open 2024 @Home, Domestic Service Platform League (DSPL) Open Challenge"
+  url: ""
+
+- year: 2024
+  month: 5
+  team: sobits
+  type: talk
+  lang: ja
+  authors: "M. Morio, Team SOBITS"
+  title: "人とロボットのインタラクションにおける迷い検知機能の導入"
+  title_en: "Introducing hesitation detection in human–robot interaction"
+  venue: "RoboCup Japan Open 2024 @Home, Simulation Open Platform League (S-OPL) Open Challenge"
+  url: ""
+
+- year: 2024
+  month: 5
+  team: sobits
+  type: talk
+  lang: ja
+  authors: "S. Suzuki, Team SOBITS"
+  title: "Team SOBITSの技術紹介"
+  title_en: "Technical overview of Team SOBITS"
+  venue: "RoboCup Japan Open 2024 @Home, Education League Poster Session"
+  url: ""
+
+- year: 2024
+  month: 5
+  team: sobits
+  type: talk
+  lang: ja
+  authors: "D. Adachi, Team SOBITS"
+  title: "家庭環境における高さの低い物体の回避"
+  title_en: "Avoiding low-height objects in home environments"
+  venue: "RoboCup Japan Open 2024 @Home, Education League Technical Challenge"
+  url: ""
 
 - year: 2024
   month: 3
@@ -410,6 +722,39 @@
   url: ""
 
 - year: 2023
+  month: 12
+  team: sobits
+  type: conference
+  lang: ja
+  authors: "鈴木 汰知, 崔 龍雲"
+  title: "2DLiDARとパン・チルト回転機構上のRGB-Dセンサを用いた人追従走行ロボットにおける対象者同定機能の開発"
+  title_en: "Development of a target-person identification function for a person-following robot using a 2D LiDAR and an RGB-D sensor on a pan-tilt mechanism"
+  venue: "The 24th SICE System Integration Division Annual Conference (SI2023), pp. 2664–2667"
+  url: "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202402265309739616"
+
+- year: 2023
+  month: 12
+  team: sobits
+  type: conference
+  lang: ja
+  authors: "金子 大基, 崔 龍雲"
+  title: "家庭環境における物体を自律的に学習する知能システムの開発"
+  title_en: "Development of an intelligent system that autonomously learns objects in home environments"
+  venue: "The 24th SICE System Integration Division Annual Conference (SI2023), pp. 3782–3784"
+  url: ""
+
+- year: 2023
+  month: 6
+  team: sobits
+  type: conference
+  lang: ja
+  authors: "VALENTIN CARDENAS KEITH, 崔 龍雲"
+  title: "トレイ上の複数物体のバランス維持のための深層強化学習を用いたロボットアーム制御の一手法"
+  title_en: "A robot-arm control method using deep reinforcement learning to keep multiple objects balanced on a tray"
+  venue: "The 37th Annual Conference of the Japanese Society for Artificial Intelligence (JSAI2023), 4O2-GS-8-01"
+  url: "https://www.jstage.jst.go.jp/article/pjsai/JSAI2023/0/JSAI2023_4O2GS801/_article/-char/ja/"
+
+- year: 2023
   month: 5
   team: erasers
   type: journal
@@ -435,6 +780,32 @@
   venue: "Proc. of the KSPSE Autumn Conference, 173–174"
   url: ""
 
+- year: 2023
+  team: sobits
+  type: conference
+  lang: ja
+  authors: "三江 啓貴, 崔 龍雲"
+  title: "生活支援ロボットのタスク遂行のための雑音環境における話者位置推定を用いた命令理解システムの開発"
+  title_en: "A command understanding system using speaker localization in noisy environments for task execution by life-support robots"
+  venue: "The 19th National Conference of the Information Systems Society of Japan (ISSJ2023)"
+  url: "https://www.jstage.jst.go.jp/article/proceedingsissj/19/0/19_P008/_article/-char/ja/"
+
+- year: 2023
+  team: sobits
+  type: conference
+  authors: "K. Ito, Y. Choi, Y. Kim"
+  title: "Improvement of Estimation Accuracy in a Portable Interface System for Sharing Positioning and Heading Information to Support a Vessel Berthing"
+  venue: "Proc. of the KSPSE Autumn Conference, 171–172"
+  url: ""
+
+- year: 2023
+  team: sobits
+  type: conference
+  authors: "Y. Han, Y. Choi, Y. Kim"
+  title: "Development of a Stereo-Vision-based Guidance System for Vessel Docking"
+  venue: "Proc. of the KSPSE Autumn Conference, 175–176"
+  url: ""
+
 - year: 2022
   month: 12
   team: ready
@@ -451,6 +822,38 @@
   authors: "Yuma Yoshimoto, Hakaru Tamukoh"
   title: "Toward Low-Power Intelligent Embedded Systems for Home Service Robots: FPGA Implementation of Binarized Dual-Stream CNN"
   venue: "The 4th International Symposium on Neuromorphic AI Hardware, S-8, Online and Kitakyushu, Japan, December 13-14, 2022"
+  url: ""
+
+- year: 2022
+  month: 11
+  team: sobits
+  type: journal
+  authors: "Kazuki Ito, Toyoharu Tsuyuzaki, Daiki Yuasa, Yongwoon Choi, Youngbok Kim"
+  title: "Development of a Portable Interface System Sharing the Positioning and Heading Information to Support a Berthing Vessel"
+  venue: "Journal of Marine Science and Engineering, 10(11), 1637"
+  url: "https://www.mdpi.com/2077-1312/10/11/1637"
+  pdf: true
+
+- year: 2022
+  month: 9
+  team: sobits
+  type: conference
+  lang: ja
+  authors: "高橋 七海, 永田 広平, 稲邑 哲也"
+  title: "VRジャグリングにおける自己体験と観察体験の差が記憶の強度・自己効力感に与える影響の調査"
+  title_en: "How the difference between performing and observing VR juggling affects memory strength and self-efficacy"
+  venue: "The 40th Annual Conference of the Robotics Society of Japan (RSJ 2022)"
+  url: "https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=202202249636819861"
+
+- year: 2022
+  month: 9
+  team: sobits
+  type: conference
+  lang: ja
+  authors: "永田 広平, 高橋 七海, 稲邑 哲也"
+  title: "VRジャグリングにおける難易度調整が体験記憶強度に与える影響の調査"
+  title_en: "How difficulty adjustment in VR juggling affects the strength of experiential memory"
+  venue: "The 40th Annual Conference of the Robotics Society of Japan (RSJ 2022)"
   url: ""
 
 - year: 2022
@@ -494,4 +897,12 @@
   authors: "Daiki Murakami, Yongwoon Choi"
   title: "Development of a person-following robot using a 2D LiDAR and a RGB-D sensor on a pan/tilt-rotated mechanism"
   venue: "Proc. of the KSPSE Autumn Conference, 63–65"
+  url: ""
+
+- year: 2022
+  team: sobits
+  type: conference
+  authors: "Kazuki Ito, Yongwoon Choi, Youngbok Kim"
+  title: "A Study on Detecting and Correcting Installation Error for Distance-Measuring Instrument with a Stereo Camera System"
+  venue: "Proc. of the KSPSE Autumn Conference, 66–68"
   url: ""
